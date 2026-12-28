@@ -7,8 +7,8 @@ Turning caffeine into code ☕ and algorithms into art 🌀
 If you enjoyed this project, follow **The Scikit Guy** for more creative coding, Python animations, AI experiments and interesting tech stories.
 
 📸 [Instagram](https://www.instagram.com/the._.scikitguy/)  
-💻 [GitHub](https://github.com/TheScikitGuy)
 🎥 [YouTube](https://www.youtube.com/channel/UCneZjwOaKmDyT4mtD1EdvJQ)  
+💻 [GitHub](https://github.com/TheScikitGuy) 
 
 ⭐ If you liked this project, consider giving it a star!
 
