@@ -8,6 +8,7 @@ If you enjoyed this project, follow **The Scikit Guy** for more creative coding,
 
 📸 [Instagram](https://www.instagram.com/the._.scikitguy/)  
 💻 [GitHub](https://github.com/TheScikitGuy)
+🎥 [YouTube](https://www.youtube.com/channel/UCneZjwOaKmDyT4mtD1EdvJQ)  
 
 ⭐ If you liked this project, consider giving it a star!
 
