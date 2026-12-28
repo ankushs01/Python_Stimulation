@@ -1,5 +1,18 @@
 # 🌿 ScikitGuy Lakeside 
 
+## 👾 More Creative Coding
+
+Turning caffeine into code ☕ and algorithms into art 🌀
+
+If you enjoyed this project, follow **The Scikit Guy** for more creative coding, Python animations, AI experiments and interesting tech stories.
+
+📸 [Instagram](https://www.instagram.com/the._.scikitguy/)  
+💻 [GitHub](https://github.com/TheScikitGuy)
+
+⭐ If you liked this project, consider giving it a star!
+
+Made with curiosity, caffeine & a few bugs. 🐛
+
 **One willow tree. Three seasons. 24 seconds of Python.**
 
 Watch a swing sway over the lake as summer greens turn to autumn gold and snow settles on the shore. Look closely for a fish jumping out of the water.
